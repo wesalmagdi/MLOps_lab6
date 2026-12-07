@@ -53,3 +53,9 @@ All model inference is performed locally without external APIs or API keys.
 ## Application Screenshot
 
 ![An AI Assistant Interface](main.png)
+## Code Generation Demonstration
+
+Your AI assistant can generate Python functions and provide explanations
+using the locally hosted Llama 3.2 model.
+
+![Code Generation Demo](main_code.png)
